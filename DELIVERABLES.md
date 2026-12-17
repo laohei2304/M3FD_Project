@@ -1,5 +1,7 @@
 # M3FD 多模态目标检测最终交付清单
 
+> **仓库版本说明（2026-12-17 精简）：** `main` 只保留源码、测试、报告 PDF、ChatGPT 讲解、关键指标和 FLIR 提交包；可编辑 DOCX、权重、完整图表/日志/审核材料及全部中间结果在 `full-archive` 分支，本地备份在 `M3FD_Backups/`。以下完整清单对 `full-archive` 分支有效；在 main 上不可见的历史产物请切换到该分支查看。
+
 实验人：LH　｜　完成日期：2026-12-17（Asia/Shanghai）　｜　项目根：`M3FD_Project/`
 
 ## 1. 先看这三个文件
@@ -7,7 +9,7 @@
 | 用途 | 文件 | 状态 |
 |---|---|---|
 | 正式 FLIR 提交包 | `outputs/submissions/LH_M3FD_YOLOv8s_all.zip` | 校验通过（15 MB；4 JSON + README.txt） |
-| 实验报告（可编辑） | `docs/M3FD_多模态目标检测实验报告_LH.docx` | final，已通过本地校验 |
+| 实验报告（可编辑） | `docs/M3FD_多模态目标检测实验报告_LH.docx` | 见 `full-archive` 分支，已通过本地校验 |
 | 实验报告（版式固定） | `docs/M3FD_多模态目标检测实验报告_LH.pdf` | final，14 页 |
 
 提交包 SHA256：`87afcb41b5ccc4c7908c3d9596c46758c09f0508821187dcb7122c3f86f95ab6`

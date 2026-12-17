@@ -1,22 +1,38 @@
 # Environments / caches
-.venv*/
+.venv*
 __pycache__/
 *.py[cod]
 .pytest_cache/
 .ipynb_checkpoints/
 *.swp
 
-# Raw datasets and symlinked data
+# Raw datasets, pretrained weights and generated image trees
 inputs/*.zip
-outputs/data/RGB/
-outputs/data/IR/
-
-# Local training/runtime caches (weights and final results are kept)
+inputs/weights/
+outputs/data/
 outputs/runs/
 outputs/flir_cache/
 .e1-backup/
+E1_patch/
 pipeline.lock
+
+# Lightweight main branch: keep only selected outputs/results
+outputs/*
+!outputs/results/
+!outputs/submissions/
+outputs/results/*
+!outputs/results/METRICS_FOR_CHAT.md
+!outputs/results/metrics_test.json
+!outputs/results/metrics_val.json
+outputs/submissions/*
+!outputs/submissions/LH_M3FD_YOLOv8s_all.zip
+
+# Supplementary audit material kept in the full-archive branch
+docs/extras/
+docs/E2_近重复审计.md
 
 # OS / editor junk
 .DS_Store
 Thumbs.db
+
+docs/M3FD_多模态目标检测实验报告_LH.docx

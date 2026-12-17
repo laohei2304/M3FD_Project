@@ -1,5 +1,7 @@
 # M3FD 双模态检测 · LH
 
+> **仓库版本：轻量 main（2026-12-17 精简）。** 这里保留源码、测试、最终报告 PDF、ChatGPT 详细讲解、关键指标和 FLIR 提交包。完整训练权重、图表、日志、可编辑 DOCX、审核材料和全部实验结果见 `full-archive` 分支（标签 `snapshot-full-2026-12-17`）；本地备份在 `M3FD_Backups/`。
+
 Linux / Python 3.12 / NVIDIA GPU。默认实验标识 LH、M3FD_YOLOv8s、DUAL。两份原始 DOCX 已放入 inputs/templates/。源码、单测和模板不含训练数据、结果或权重。以下命令都在解压后的 M3FD_Project 目录执行。
 
 ## 1　安装与 CUDA 验证
@@ -135,10 +137,10 @@ tail -n 80 outputs/logs/all.log
 
 ## 8　本机实测交付与附加材料
 
-- 最终报告：`docs/M3FD_多模态目标检测实验报告_LH.docx` 与同名 PDF。
+- 最终报告：`docs/M3FD_多模态目标检测实验报告_LH.pdf`；可编辑 DOCX 在 `full-archive` 分支。
 - 正式提交包：`outputs/submissions/LH_M3FD_YOLOv8s_all.zip`。
 - 本轮实测摘要：`DELIVERABLES.md`、`outputs/results/METRICS_FOR_CHAT.md`。
-- E2 近重复审计：`scripts/e2_near_duplicates.py`、`outputs/results/near_duplicate.md`。
+- E2 近重复审计：`scripts/e2_near_duplicates.py`；运行结果见 `full-archive` 分支。
 - ChatGPT 详细讲解：`docs/M3FD_项目详细讲解_ChatGPT.md`。
-- 答辩大纲、审核与独立核验：`docs/extras/`。
+- 答辩大纲、审核与独立核验：见 `full-archive` 分支的 `docs/extras/`。
 - VS Code 任务：`.vscode/tasks.json`；Python 解释器见 `.vscode/settings.json`。

@@ -1,5 +1,0 @@
-
- 2026-12-17T14:29:55+08:00 validate
-提交校验通过 {'images_rgb_val': {'boxes': 55091, 'empty_images': 7, 'images': 1085}, 'images_thermal_val': {'boxes': 32787, 'empty_images': 42, 'images': 1144}, 'video_rgb_test': {'boxes': 183431, 'empty_images': 337, 'images': 3749}, 'video_thermal_test': {'boxes': 114970, 'empty_images': 417, 'images': 3749}}
-报告校验通过 final /home/lhlbw/Documents/deepseek-harness/default-workspace/M3FD_Project/docs/M3FD_多模态目标检测实验报告_LH.docx
-回传摘要 /home/lhlbw/Documents/deepseek-harness/default-workspace/M3FD_Project/outputs/results/METRICS_FOR_CHAT.md
