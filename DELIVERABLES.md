@@ -84,6 +84,7 @@
 - 报告：14 页，严格使用原模板 9 张表；4.1 test 四模型表；4.2 三个真实场景（Night 00605、Glare 02123、Haze 00783，均人工核实、无替代）；4.3 含 E2 审计；4.4 含 val 消融与 bootstrap；附录含分类/尺寸/成本、曲线、PR、混淆矩阵、场景全幅、失败例、复现说明。
 - 补充材料：
   - `docs/report_analysis.json`（最终报告分析 JSON）
+  - `docs/M3FD_项目详细讲解_ChatGPT.md`（ChatGPT 项目详细讲解，含 3 分钟讲稿与 8 个答辩问题）
   - `docs/extras/FINAL_AUDIT.md`（A4 审核）
   - `docs/extras/defense_slides.md`（15 页答辩大纲与高风险问答）
   - `docs/extras/INDEPENDENT_VERIFICATION.md`（实际 ZIP/PDF 独立核验，结论 PASS；仅有非阻塞排版小问题）
