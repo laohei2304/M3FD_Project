@@ -1,0 +1,11 @@
+# Python 3.12. 先执行 bash install.sh，GPU torch 与 torchvision 由独立 CUDA 索引安装。
+ultralytics>=8.3.150,<9
+opencv-python>=4.10,<6
+numpy>=1.26,<3
+pycocotools>=2.0.8,<3
+matplotlib>=3.8,<4
+Pillow>=10,<14
+PyYAML>=6,<7
+python-docx>=1.1,<2
+ultralytics-thop>=2.0.14,<3
+ijson>=3.3,<4

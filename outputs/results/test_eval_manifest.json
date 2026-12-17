@@ -1,0 +1,46 @@
+{
+  "status": "complete",
+  "started": "2026-12-17T14:22:24+08:00",
+  "freeze_sha": "636de8df8c3a828a7452672732cfcc1d4b93e85dc01e7b4f5337c3a7ae7b5168",
+  "repair_reason": "",
+  "environment": {
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "cuda": "12.8",
+    "cpu": "AMD Ryzen 9 8945HX with Radeon Graphics",
+    "ram_GiB": 30.6,
+    "python": "3.12.16",
+    "versions": {
+      "torch": "2.11.0+cu128",
+      "torchvision": "0.26.0+cu128",
+      "ultralytics": "8.4.244",
+      "numpy": "2.5.5",
+      "pycocotools": "2.0.11",
+      "opencv-python": "5.1.0.95",
+      "ultralytics-thop": "2.2.5"
+    }
+  },
+  "code": {
+    "check_cuda.py": "26e441578226ed719834920cb2caa82b31591408bb24f7d15a7cb9d3ad3e16cb",
+    "fusion.py": "6f80c00d35b2ab69394eeb83bbce17e364b5b2d3b454173452dab002994361ed",
+    "main.py": "c0eed01f7db6a6acdb1d3e02bf260d2b988a74e035512dbb907fc60d9fcb315d",
+    "metrics.py": "985f0dfd6d1c606ec2b82faf651708d45f46f31b960e062668ffde48a48c68a9",
+    "visuals.py": "592c33488e8d8b2d79cad3a06ffba11d8a672b294cb368a6eccaf6142aac8e6f",
+    "build_report.py": "4100add42cf41bd337a2879949d076a9e7f6ce7849b909ee7ad20e1030e7e0a2",
+    "evaluate.py": "ffcf3f0422443283eca37f4327b4f0da11af4259ba0ba3d3fe427542ff4bd039",
+    "infer_flir.py": "c91adc237bf65714d06f2ee6403e34c94b0bd0d0c70ee21ae8d937bdc74b0d63",
+    "predict.py": "19f8c5fbeff86b0b406323623647d8bf8832fcf4ad0fc8b38a46f33e2913682f",
+    "prepare_data.py": "e8cfc64c7cfefc4d2ba0b3db1d22e6649f53d1148ff43e59397a6ef570920176",
+    "summary.py": "b12d4627e35f63b4fbf35ff731c77fdd1b83cdd79e6cc40999bd30c95695f41c",
+    "train_branches.py": "37a09514953985f8f3276e6c8b630fe125bc333d53e8e12c99aad36528a404ae",
+    "utils.py": "9c26e006122f08eb283c3215bb2a83f3ca5d92bfb2997e18e0e5f1ba4fa3cafd",
+    "validate_report.py": "8071c6f59bbcd844a9eb4b77db64099beab1f0db5a2291e42c6a20b0f1a3e0ad",
+    "validate_submission.py": "b4c94fdedbe245026a4fb3be329ffe156edea589148017ec528bad786af77b26"
+  },
+  "split_sha": "c6377109d3472bef60d5e37dfd6f993eb07b728db27df701c027273a6bf12231",
+  "finished": "2026-12-17T14:22:55+08:00",
+  "artifacts": {
+    "metrics_test.json": "143f563f124bc46fa642babaebaaf7ee12b3472f7a4931b93801b6ee77834bee",
+    "test_predictions.json": "e69e07cfab3f62893106bf889a8fdddaa7f39f053dc1b197e1c3fbfeb9cd3739",
+    "bootstrap.json": "c1fa4eeda3dc46bdfbc7faab78a3156dc4c184290c0d3e74fb8b20a2e3f0d445"
+  }
+}

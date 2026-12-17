@@ -1,0 +1,17 @@
+{
+  "Night": {
+    "stem": "00605",
+    "confirmed": true,
+    "substitute": false
+  },
+  "Glare / Challenge": {
+    "stem": "02123",
+    "confirmed": true,
+    "substitute": false
+  },
+  "Overcast / Haze": {
+    "stem": "00783",
+    "confirmed": true,
+    "substitute": false
+  }
+}

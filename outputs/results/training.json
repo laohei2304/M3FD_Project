@@ -1,0 +1,105 @@
+{
+  "signature": "0327fcd09e0fc4ed41dafca816e1cc1f38e8b2c4aaf332a584c3234b8479b584",
+  "split": "c6377109d3472bef60d5e37dfd6f993eb07b728db27df701c027273a6bf12231",
+  "environment": {
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "cuda": "12.8",
+    "cpu": "AMD Ryzen 9 8945HX with Radeon Graphics",
+    "ram_GiB": 30.6,
+    "python": "3.12.16",
+    "versions": {
+      "torch": "2.11.0+cu128",
+      "torchvision": "0.26.0+cu128",
+      "ultralytics": "8.4.244",
+      "numpy": "2.5.5",
+      "pycocotools": "2.0.11",
+      "opencv-python": "5.1.0.95",
+      "ultralytics-thop": "2.2.5"
+    }
+  },
+  "autobatch": 14,
+  "history": [],
+  "options": {
+    "model": "yolov8s",
+    "batch": 8,
+    "imgsz": 640,
+    "epochs": 100,
+    "workers": 4,
+    "init_sha": "1f47a78bf100391c2a140b7ac73a1caae18c32779be7d310658112f7ac9aa78a"
+  },
+  "estimate_h": 1.7629543961453653,
+  "RGB": {
+    "completed": "2026-12-17T13:41:42+08:00",
+    "epochs_run": 100,
+    "best_val_map_epoch": 89,
+    "median_s": 23.393886301999373,
+    "last_s": 23.63613870500012,
+    "peak_GiB": 1.8315691947937012,
+    "first": {
+      "seconds": 24.369608355998935,
+      "peak_GiB": 1.797658920288086,
+      "optimizer": "AdamW",
+      "lr": [
+        0.0003324275362318841,
+        0.0003324275362318841,
+        0.0003324275362318841
+      ],
+      "amp": true,
+      "initial_lr": [
+        0.001,
+        0.001,
+        0.001
+      ]
+    },
+    "sha256": "f5b7ea35cacb19cd9d6ed9941107f8fe82b0219af217eac5f7697e677f1f60b1",
+    "run": "runs/train_2e4e7b2b53b7/RGB",
+    "sources": {
+      "results.csv": "6e4ee12c1891ca6003f92223a3768088435aa3aff41f5177cd5a4acdd2e10cec",
+      "epochs.json": "ba673cbffd5f4821ab21634a4e80fcfc23a8705fb4f7f4e71ac4e80a7a2ff3e4",
+      "args.yaml": "2d7207dfb2316108472f91aa6ece20a881ed20e4438c3a43b9aa36c8ff6cf27a"
+    }
+  },
+  "IR": {
+    "completed": "2026-12-17T14:21:11+08:00",
+    "epochs_run": 100,
+    "best_val_map_epoch": 100,
+    "median_s": 23.801854449500752,
+    "last_s": 22.091467922999072,
+    "peak_GiB": 1.8315691947937012,
+    "first": {
+      "seconds": 24.81305257799977,
+      "peak_GiB": 1.797658920288086,
+      "optimizer": "AdamW",
+      "lr": [
+        0.0003324275362318841,
+        0.0003324275362318841,
+        0.0003324275362318841
+      ],
+      "amp": true,
+      "initial_lr": [
+        0.001,
+        0.001,
+        0.001
+      ]
+    },
+    "sha256": "8937ae1678576cdf4c4313f8f2a7d9b05d88effcd0cf7b1faab3cc67b2e8fdc0",
+    "run": "runs/train_2e4e7b2b53b7/IR",
+    "sources": {
+      "results.csv": "c6387be4cccbb1fb888f8f15f7fe86d316ed2714ac6c186bae5a9b4fcb133e07",
+      "epochs.json": "24c70bd8a130dc1f1e41789978cb2bfd1b5b4133cd154bb6ba86634e3e8d0581",
+      "args.yaml": "d73d85f56e9f5e35be1dd362e32f11f9d450651034438d04c55f96c5089aa4ab"
+    }
+  },
+  "requested": {
+    "imgsz": 640,
+    "epochs": 100,
+    "patience": 20,
+    "amp": true,
+    "optimizer": "auto",
+    "lr0": 0.01,
+    "cos_lr": true,
+    "close_mosaic": 10,
+    "workers": 4,
+    "device": 0
+  }
+}

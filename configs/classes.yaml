@@ -1,0 +1,7 @@
+# 行序 = YOLO id，COCO = id + 1
+- {name: People, flir: 1, group: A}
+- {name: Car, flir: 3, group: B}
+- {name: Bus, flir: 6, group: B}
+- {name: Motorcycle, flir: 4, group: A}
+- {name: Lamp, flir: 10, group: A}
+- {name: Truck, flir: 8, group: B}

@@ -1,0 +1,18 @@
+读取 4200 张 RGB 图，CPU workers=2，不使用 GPU。
+已解码 500/4200
+已解码 1000/4200
+已解码 1500/4200
+已解码 2000/4200
+已解码 2500/4200
+已解码 3000/4200
+已解码 3500/4200
+已解码 4000/4200
+train-train  7562 / 4320330
+train-val  3155 / 1852200
+train-test  3290 / 1852200
+val-val  318 / 198135
+val-test  661 / 396900
+test-test  329 / 198135
+主阈值跨组 7106 对，含像素完全一致 0 对。用时 36.61 s。
+/home/lhlbw/Documents/deepseek-harness/default-workspace/M3FD_Project/outputs/results/near_duplicate.json
+/home/lhlbw/Documents/deepseek-harness/default-workspace/M3FD_Project/outputs/results/near_duplicate.md

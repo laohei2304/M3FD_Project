@@ -1,0 +1,22 @@
+# Environments / caches
+.venv*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.swp
+
+# Raw datasets and symlinked data
+inputs/*.zip
+outputs/data/RGB/
+outputs/data/IR/
+
+# Local training/runtime caches (weights and final results are kept)
+outputs/runs/
+outputs/flir_cache/
+.e1-backup/
+pipeline.lock
+
+# OS / editor junk
+.DS_Store
+Thumbs.db

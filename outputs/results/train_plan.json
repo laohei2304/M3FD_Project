@@ -1,0 +1,31 @@
+{
+  "signature": "0327fcd09e0fc4ed41dafca816e1cc1f38e8b2c4aaf332a584c3234b8479b584",
+  "split": "c6377109d3472bef60d5e37dfd6f993eb07b728db27df701c027273a6bf12231",
+  "environment": {
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "cuda": "12.8",
+    "cpu": "AMD Ryzen 9 8945HX with Radeon Graphics",
+    "ram_GiB": 30.6,
+    "python": "3.12.16",
+    "versions": {
+      "torch": "2.11.0+cu128",
+      "torchvision": "0.26.0+cu128",
+      "ultralytics": "8.4.244",
+      "numpy": "2.5.5",
+      "pycocotools": "2.0.11",
+      "opencv-python": "5.1.0.95",
+      "ultralytics-thop": "2.2.5"
+    }
+  },
+  "autobatch": 14,
+  "history": [],
+  "options": {
+    "model": "yolov8s",
+    "batch": 8,
+    "imgsz": 640,
+    "epochs": 100,
+    "workers": 4,
+    "init_sha": "1f47a78bf100391c2a140b7ac73a1caae18c32779be7d310658112f7ac9aa78a"
+  },
+  "estimate_h": 1.7629543961453653
+}

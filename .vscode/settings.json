@@ -1,0 +1,20 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv_m3fd/bin/python",
+  "python.terminal.activateEnvironment": true,
+  "files.watcherExclude": {
+    "**/outputs/**": true,
+    "**/inputs/**": true,
+    "**/.e1-backup/**": true,
+    "**/.venv_m3fd/**": true
+  },
+  "python.analysis.exclude": [
+    "**/outputs/**",
+    "**/inputs/**",
+    "**/.e1-backup/**",
+    "**/.venv_m3fd/**"
+  ],
+  "python.analysis.autoImportCompletions": false,
+  "files.exclude": {
+    "**/__pycache__": true
+  }
+}

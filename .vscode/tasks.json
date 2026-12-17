@@ -1,0 +1,37 @@
+{
+  "version": "2.0.0",
+  "inputs": [
+    {
+      "id": "stage",
+      "type": "pickString",
+      "description": "M3FD pipeline stage",
+      "options": ["prepare", "smoke", "train", "fuse", "eval", "flir", "report", "validate", "all"],
+      "default": "train"
+    }
+  ],
+  "tasks": [
+    {
+      "label": "M3FD: run pipeline stage",
+      "type": "shell",
+      "command": "bash run.sh --stage ${input:stage}",
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": [],
+      "group": { "kind": "build", "isDefault": true },
+      "presentation": { "reveal": "always", "panel": "dedicated" }
+    },
+    {
+      "label": "M3FD: run tests",
+      "type": "shell",
+      "command": ".venv_m3fd/bin/python -m unittest discover -s tests -v",
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "dedicated" }
+    },
+    {
+      "label": "M3FD: run stage then tests",
+      "dependsOrder": "sequence",
+      "dependsOn": ["M3FD: run pipeline stage", "M3FD: run tests"],
+      "problemMatcher": []
+    }
+  ]
+}
